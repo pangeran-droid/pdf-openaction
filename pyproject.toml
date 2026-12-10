@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-openaction"
+version = "0.3.0"
+description = "Inspect and scan PDF document actions, and set /OpenAction JavaScript."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pikepdf>=8.0.0",
+]
+
+[project.scripts]
+pdf-openaction = "pdf_openaction.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
