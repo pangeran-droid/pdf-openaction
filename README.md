@@ -83,6 +83,17 @@ Run the test suite with:
 python -m unittest discover -s tests -v
 ```
 
+## Example
+
+`default command`
+<img src=".github/assets/example.png" />
+
+`example target`
+<img src=".github/assets/example2.png" />
+
+`preview file`
+<img src=".github/assets/example3.png" />
+
 ## Scope and Safety
 
 This tool inventories action dictionaries reachable from the PDF catalog. It
